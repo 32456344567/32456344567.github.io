@@ -15,7 +15,22 @@ interface TimelineItem {
 
 const timeline: TimelineItem[] = [
   {
-    period: "Dic. 2024 — Presente",
+    period: "Nov. 2026 — Presente",
+    role: "Supervisor de Producción",
+    company: "Industrial Pesquera Santa Priscila",
+    location: "Guayaquil, Guayas, Ecuador",
+    type: "Jornada completa",
+    description:
+      "Supervisión operativa de líneas de procesamiento y empaque de camarón de exportación en turnos continuos, coordinando personal y balanceo de líneas para asegurar el cumplimiento del plan diario de producción.",
+    achievements: [
+      "Supervisé la operación en líneas de proceso y empaque, liderando cuadrillas operativas y optimizando tiempos de ciclo en turno continuo.",
+      "Controlé indicadores críticos de rendimiento (yield), productividad (lb/h-hombre) y reducción de mermas operativas en piso de planta.",
+      "Aseguré el cumplimiento de normativas de inocuidad alimentaria (HACCP, BPM, BAP, ASC), trazabilidad de lotes y estándares de seguridad industrial.",
+    ],
+    skills: ["Supervisión de Producción", "Control de Rendimientos (Yield)", "HACCP / BPM", "Normativas BAP & ASC", "Balanceo de Líneas", "Liderazgo de Turno"],
+  },
+  {
+    period: "Dic. 2024 — Nov. 2026",
     role: "Técnico de PTAR",
     company: "Incarpalm",
     location: "Machala, El Oro, Ecuador",

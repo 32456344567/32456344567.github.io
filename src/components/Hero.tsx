@@ -94,7 +94,7 @@ export default function Hero() {
             <div className="pt-4 border-t border-neutral-200/80 flex flex-wrap items-center gap-y-2 gap-x-6 text-xs font-mono text-neutral-500">
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                <span>Técnico de PTAR (Incarpalm)</span>
+                <span>Supervisor de Producción (Santa Priscila)</span>
               </div>
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
