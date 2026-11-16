@@ -199,6 +199,50 @@ const projects: Project[] = [
       engineeringFocus: "Capacidad de proceso Cp/Cpk, gráficos de control SPC y metodología DMAIC",
     },
   },
+  {
+    id: "hse-vision-ai",
+    number: "04",
+    title: "HSE Vision AI — Detección de EPPs, Zonas de Riesgo y Acciones CAPA",
+    headline: "De Alertas Ruidosas Frame-a-Frame a Episodios Accionables y Prevención en Piso",
+    category: "VISIÓN POR COMPUTADORA · SEGURIDAD INDUSTRIAL (HSE)",
+    problem:
+      "Los sistemas convencionales de visión artificial disparan cientos de alertas por minuto a 25 FPS por el mismo operario, generando fatiga de alertas en supervisores, exponiendo rostros sin privacidad y sin indicar qué acción preventiva tomar.",
+    solution:
+      "Construí un motor de inferencia sobre CCTV existente (3x YOLOv8 + Hungarian Tracking + PolygonZone) con difuminado facial automático (privacidad por diseño) y un agregador temporal (EpisodeAggregator >= 0.8s) que consolida detecciones en episodios únicos y prioriza hotspots con acciones CAPA.",
+    businessImpact:
+      "Eliminación de fatiga de alertas consolidando 891 frames (3 cámaras) en 44 episodios auditables y 9 hotspots priorizados por exposición acumulada en segundos, exportando bitácora Excel CAPA y reporte ejecutivo sin cambiar cámaras.",
+    bullets: [
+      "Deduplicación espacio-temporal (>= 0.8 s) con seguimiento por ID de operario para registrar inicio, fin y duración real de exposición.",
+      "Calibración gráfica de polígonos de riesgo (zona crítica de prensa, carril de montacargas y sendero peatonal) y privacidad facial automática.",
+      "Workstation web en FastAPI con análisis de video bajo demanda, monitor RTSP/Webcam y exportación directa a Excel CAPA y Markdown.",
+    ],
+    metrics: [
+      { label: "Episodios Auditables", value: "44", hint: "Consolidados desde 891 frames" },
+      { label: "Hotspots CAPA", value: "9 zonas", hint: "Priorizados por exposición (s)" },
+      { label: "Privacidad Facial", value: "100%", hint: "Blur automático en video/capturas" },
+    ],
+    tags: ["Python", "YOLOv8", "OpenCV", "FastAPI", "Hungarian Tracking", "PolygonZone", "CAPA"],
+    image: "/assets/img/hse_vision_hud.png",
+    views: [
+      {
+        title: "Vista 01: HUD Industrial & Zonas Calibradas",
+        desc: "Detección de EPPs, polígonos de riesgo en prensa/pasillo logístico y difuminado facial automático.",
+        img: "/assets/img/hse_vision_hud.png",
+      },
+      {
+        title: "Vista 02: Proximidad Operario–Montacargas",
+        desc: "Monitoreo de cruce logístico y cálculo de distancia crítica entre peatones y montacargas.",
+        img: "/assets/img/hse_vision_forklift.png",
+      },
+    ],
+    liveUrl: "https://github.com/32456344567/10_Vision_EPPs_Zonas_Riesgo_HSE#readme",
+    githubUrl: "https://github.com/32456344567/10_Vision_EPPs_Zonas_Riesgo_HSE",
+    technicalDetails: {
+      process: "Monitoreo CCTV en zona de prensas, pasillo logístico y tránsito de montacargas (CAM-01, CAM-02, CAM-03)",
+      dataset: "891 frames (35.6 s @ 25 FPS) del dataset público Voxel51/Safe_and_Unsafe_Behaviours (CC BY 4.0)",
+      engineeringFocus: "Deduplicación temporal de episodios, anonimización facial y priorización de acciones CAPA",
+    },
+  },
 ];
 
 export default function ThingsIveBuilt() {
