@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { CheckCircle2, Award, Building2, Sparkles, Filter } from "lucide-react";
@@ -446,34 +446,34 @@ export default function PeriodicTable() {
       : elements.filter((el) => el.category === selectedCategory);
 
   return (
-    <section id="stack" className="py-24 border-b border-neutral-200 bg-white">
+    <section id="stack" className="py-24 border-b border-slate-200 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Encabezado Editorial de Sección */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div className="space-y-3">
             <div className="flex items-center gap-2">
-              <span className="text-xs font-mono font-semibold tracking-wider text-neutral-400 uppercase block">
+              <span className="text-xs font-mono font-semibold tracking-wider text-slate-400 uppercase block">
                 02 — ARQUITECTURA DE COMPETENCIAS
               </span>
             </div>
-            <h2 className="text-4xl sm:text-5xl font-serif font-bold text-neutral-900 tracking-tight">
+            <h2 className="text-4xl sm:text-5xl font-serif font-bold text-[#0F1E36] tracking-tight">
               La tabla periódica de mi stack técnico.
             </h2>
-            <p className="text-neutral-600 text-sm sm:text-base max-w-2xl font-normal leading-relaxed">
+            <p className="text-slate-600 text-sm sm:text-base max-w-2xl font-normal leading-relaxed">
               30 competencias técnicas de ingeniería química, planta industrial y analítica de datos agrupadas por familias químicas. 
               Haz clic en cualquier elemento para inspeccionar su aplicación real en planta.
             </p>
           </div>
 
           {/* Filtros de Categorías - 100% Español */}
-          <div className="flex flex-wrap items-center gap-1.5 p-1.5 bg-neutral-100/90 rounded-xl border border-neutral-200/80 text-xs font-mono">
+          <div className="flex flex-wrap items-center gap-1.5 p-1.5 bg-slate-100/90 rounded-xl border border-slate-200/80 text-xs font-mono">
             <button
               onClick={() => setSelectedCategory("all")}
               className={`px-3 py-1.5 rounded-lg transition-all ${
                 selectedCategory === "all"
-                  ? "bg-neutral-900 text-white font-medium shadow-sm"
-                  : "text-neutral-600 hover:text-neutral-900 hover:bg-neutral-200/60"
+                  ? "bg-[#0F1E36] text-white font-medium shadow-sm"
+                  : "text-slate-600 hover:text-[#0F1E36] hover:bg-slate-200/60"
               }`}
             >
               Todos
@@ -483,7 +483,7 @@ export default function PeriodicTable() {
               className={`px-3 py-1.5 rounded-lg transition-all ${
                 selectedCategory === "processes"
                   ? "bg-blue-600 text-white font-medium shadow-sm"
-                  : "text-neutral-600 hover:text-blue-700 hover:bg-blue-50"
+                  : "text-slate-600 hover:text-blue-700 hover:bg-blue-50"
               }`}
             >
               Química & Procesos
@@ -493,7 +493,7 @@ export default function PeriodicTable() {
               className={`px-3 py-1.5 rounded-lg transition-all ${
                 selectedCategory === "plant"
                   ? "bg-violet-600 text-white font-medium shadow-sm"
-                  : "text-neutral-600 hover:text-violet-700 hover:bg-violet-50"
+                  : "text-slate-600 hover:text-violet-700 hover:bg-violet-50"
               }`}
             >
               Planta & Mant.
@@ -503,7 +503,7 @@ export default function PeriodicTable() {
               className={`px-3 py-1.5 rounded-lg transition-all ${
                 selectedCategory === "data"
                   ? "bg-emerald-600 text-white font-medium shadow-sm"
-                  : "text-neutral-600 hover:text-emerald-700 hover:bg-emerald-50"
+                  : "text-slate-600 hover:text-emerald-700 hover:bg-emerald-50"
               }`}
             >
               Datos & IA
@@ -513,7 +513,7 @@ export default function PeriodicTable() {
               className={`px-3 py-1.5 rounded-lg transition-all ${
                 selectedCategory === "hse"
                   ? "bg-amber-600 text-white font-medium shadow-sm"
-                  : "text-neutral-600 hover:text-amber-700 hover:bg-amber-50"
+                  : "text-slate-600 hover:text-amber-700 hover:bg-amber-50"
               }`}
             >
               Seguridad & HSE
@@ -523,7 +523,7 @@ export default function PeriodicTable() {
               className={`px-3 py-1.5 rounded-lg transition-all ${
                 selectedCategory === "quality"
                   ? "bg-rose-600 text-white font-medium shadow-sm"
-                  : "text-neutral-600 hover:text-rose-700 hover:bg-rose-50"
+                  : "text-slate-600 hover:text-rose-700 hover:bg-rose-50"
               }`}
             >
               Gestión & Calidad
@@ -535,7 +535,7 @@ export default function PeriodicTable() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
           {/* Cuadrícula de Elementos de la Tabla Periódica */}
-          <div className="lg:col-span-8 bg-neutral-50/70 p-6 rounded-2xl border border-neutral-200">
+          <div className="lg:col-span-8 bg-slate-50/70 p-6 rounded-2xl border border-slate-200">
             <div className="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-6 gap-2.5 sm:gap-3">
               {filteredElements.map((el) => {
                 const isSelected = activeElement.symbol === el.symbol;
@@ -546,7 +546,7 @@ export default function PeriodicTable() {
                     onClick={() => setActiveElement(el)}
                     className={`relative aspect-square rounded-xl p-2.5 flex flex-col justify-between transition-all duration-200 text-left border ${
                       isSelected
-                        ? "ring-2 ring-neutral-900 bg-neutral-900 text-white border-neutral-900 shadow-lg scale-105 z-10"
+                        ? "ring-2 ring-slate-900 bg-[#0F1E36] text-white border-[#0F1E36] shadow-lg scale-105 z-10"
                         : `${el.categoryBg} ${el.categoryBorder} hover:scale-102 hover:shadow-md`
                     }`}
                   >
@@ -554,7 +554,7 @@ export default function PeriodicTable() {
                     <div className="flex justify-between items-start w-full">
                       <span
                         className={`text-[10px] font-mono leading-none ${
-                          isSelected ? "text-neutral-400" : "text-neutral-500"
+                          isSelected ? "text-slate-400" : "text-slate-500"
                         }`}
                       >
                         {String(el.number).padStart(2, "0")}
@@ -576,7 +576,7 @@ export default function PeriodicTable() {
                     <div className="w-full truncate text-center">
                       <span
                         className={`text-[10px] sm:text-[11px] font-sans font-medium truncate block leading-tight ${
-                          isSelected ? "text-neutral-200" : "text-neutral-800"
+                          isSelected ? "text-slate-200" : "text-slate-800"
                         }`}
                       >
                         {el.name}
@@ -588,7 +588,7 @@ export default function PeriodicTable() {
             </div>
 
             {/* Leyenda de la tabla periódica */}
-            <div className="mt-6 pt-4 border-t border-neutral-200/80 flex flex-wrap items-center justify-between text-[11px] font-mono text-neutral-500 gap-3">
+            <div className="mt-6 pt-4 border-t border-slate-200/80 flex flex-wrap items-center justify-between text-[11px] font-mono text-slate-500 gap-3">
               <span className="flex items-center gap-1.5">
                 <span className="w-2.5 h-2.5 rounded-full bg-blue-500"></span> Procesos
               </span>
@@ -609,13 +609,13 @@ export default function PeriodicTable() {
 
           {/* Tarjeta Lateral de Detalle Interactivo */}
           <div className="lg:col-span-4 sticky top-28">
-            <div className="bg-white rounded-2xl border border-neutral-200 p-6 sm:p-7 shadow-xl shadow-neutral-100 transition-all">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-xl shadow-slate-100 transition-all">
               
               {/* Encabezado del Elemento */}
-              <div className="flex items-start justify-between pb-6 border-b border-neutral-100">
+              <div className="flex items-start justify-between pb-6 border-b border-slate-100">
                 <div className="flex items-center gap-4">
-                  <div className="w-16 h-16 rounded-2xl bg-neutral-900 text-white flex flex-col items-center justify-center font-mono shadow-md">
-                    <span className="text-[10px] text-neutral-400 leading-none">
+                  <div className="w-16 h-16 rounded-2xl bg-[#0F1E36] text-white flex flex-col items-center justify-center font-mono shadow-md">
+                    <span className="text-[10px] text-slate-400 leading-none">
                       #{String(activeElement.number).padStart(2, "0")}
                     </span>
                     <span className="text-2xl font-bold leading-tight">
@@ -623,10 +623,10 @@ export default function PeriodicTable() {
                     </span>
                   </div>
                   <div>
-                    <span className="text-[10px] font-mono uppercase tracking-wider text-neutral-500 font-semibold block">
+                    <span className="text-[10px] font-mono uppercase tracking-wider text-slate-500 font-semibold block">
                       {activeElement.categoryName}
                     </span>
-                    <h3 className="text-xl font-bold text-neutral-900 leading-tight">
+                    <h3 className="text-xl font-bold text-[#0F1E36] leading-tight">
                       {activeElement.name}
                     </h3>
                   </div>
@@ -638,21 +638,21 @@ export default function PeriodicTable() {
                 
                 {/* Subtema 1: Definición Técnica */}
                 <div>
-                  <h4 className="text-xs font-mono font-semibold text-neutral-500 uppercase tracking-wider mb-1.5">
+                  <h4 className="text-xs font-mono font-semibold text-slate-500 uppercase tracking-wider mb-1.5">
                     Definición Técnica & Alcance
                   </h4>
-                  <p className="text-sm text-neutral-700 leading-relaxed font-normal">
+                  <p className="text-sm text-slate-700 leading-relaxed font-normal">
                     {activeElement.description}
                   </p>
                 </div>
 
                 {/* Subtema 2: Aplicación en Terreno */}
-                <div className="p-3.5 bg-neutral-50 rounded-xl border border-neutral-200/80 space-y-1.5">
-                  <h4 className="text-xs font-mono font-semibold text-neutral-600 uppercase tracking-wider flex items-center gap-1.5">
-                    <Building2 className="w-3.5 h-3.5 text-neutral-500" />
+                <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200/80 space-y-1.5">
+                  <h4 className="text-xs font-mono font-semibold text-slate-600 uppercase tracking-wider flex items-center gap-1.5">
+                    <Building2 className="w-3.5 h-3.5 text-slate-500" />
                     <span>Aplicación en Terreno</span>
                   </h4>
-                  <p className="text-sm text-neutral-700 leading-relaxed font-normal">
+                  <p className="text-sm text-slate-700 leading-relaxed font-normal">
                     {activeElement.experience}
                   </p>
                 </div>
@@ -672,14 +672,14 @@ export default function PeriodicTable() {
 
                 {/* Subtema 4: Variables & Palabras Clave */}
                 <div>
-                  <h4 className="text-xs font-mono font-semibold text-neutral-500 uppercase tracking-wider mb-2">
+                  <h4 className="text-xs font-mono font-semibold text-slate-500 uppercase tracking-wider mb-2">
                     Variables & Palabras Clave
                   </h4>
                   <div className="flex flex-wrap gap-1.5">
                     {activeElement.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="px-2.5 py-1 bg-neutral-100 text-neutral-700 font-mono text-xs rounded-md border border-neutral-200/60"
+                        className="px-2.5 py-1 bg-slate-100 text-slate-700 font-mono text-xs rounded-md border border-slate-200/60"
                       >
                         {tag}
                       </span>
@@ -690,7 +690,7 @@ export default function PeriodicTable() {
               </div>
 
               {/* Pie de la tarjeta */}
-              <div className="pt-4 border-t border-neutral-100 flex items-center justify-between text-xs font-mono text-neutral-400">
+              <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-mono text-slate-400">
                 <span>VERIFICADO EN PLANTA</span>
                 <span className="flex items-center gap-1 text-emerald-600 font-medium">
                   <CheckCircle2 className="w-3.5 h-3.5" /> Activo

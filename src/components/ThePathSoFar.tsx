@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { ArrowUpRight, Briefcase, GraduationCap, MapPin } from "lucide-react";
 
@@ -39,7 +39,7 @@ const timeline: TimelineItem[] = [
       "Supervisión y control operativo continuo de la Planta de Tratamiento de Aguas Residuales industriales (PTAR continua y sistema DAF) en turnos rotativos 24/7.",
     achievements: [
       "Aseguré el 100% de cumplimiento normativo ambiental TULSMA Libro VI Anexo 1 en descarga continua.",
-      "Optimizé la dosificación de coagulante y floculante en el sistema DAF mediante balances de materia y pruebas de sedimentación.",
+      "Optimicé la dosificación de coagulante y floculante en el sistema DAF mediante balances de materia y pruebas de sedimentación.",
       "Gestioné el reporte, seguimiento y cierre de avisos técnicos para bombas y sopladores en SAP PM, garantizando disponibilidad mecánica.",
       "Estandaricé Procedimientos Operativos (POEs) y diagramé flujos en BPMN 2.0 (Bizagi Modeler).",
     ],
@@ -124,18 +124,18 @@ const timeline: TimelineItem[] = [
 
 export default function ThePathSoFar() {
   return (
-    <section id="experiencia" className="py-24 border-b border-neutral-200 bg-white">
+    <section id="experiencia" className="py-24 border-b border-slate-200 bg-white">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Encabezado Editorial en Español - Jerarquía Nivel 1, 2, 3 */}
         <div className="space-y-3 mb-16">
-          <span className="text-xs font-mono font-semibold tracking-wider text-neutral-400 uppercase block">
+          <span className="text-xs font-mono font-semibold tracking-wider text-slate-400 uppercase block">
             04 — EXPERIENCIA PROFESIONAL EN PLANTA
           </span>
-          <h2 className="text-4xl sm:text-5xl font-serif font-bold text-neutral-900 tracking-tight">
+          <h2 className="text-4xl sm:text-5xl font-serif font-bold text-[#0F1E36] tracking-tight">
             Mi trayectoria profesional.
           </h2>
-          <p className="text-neutral-600 text-sm sm:text-base max-w-2xl font-normal leading-relaxed">
+          <p className="text-slate-600 text-sm sm:text-base max-w-2xl font-normal leading-relaxed">
             Historial oficial de cargos técnicos y pasantías industriales en planta continua, tratamiento de efluentes, seguridad industrial HSE y laboratorios de calidad.
           </p>
         </div>
@@ -145,14 +145,14 @@ export default function ThePathSoFar() {
           {timeline.map((item, index) => (
             <div
               key={index}
-              className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 pb-12 border-b border-neutral-100 last:border-b-0 items-start group"
+              className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 pb-12 border-b border-slate-100 last:border-b-0 items-start group"
             >
               {/* Periodo y Tipo */}
               <div className="md:col-span-3">
-                <span className="text-base sm:text-lg font-mono font-bold text-neutral-900 block">
+                <span className="text-base sm:text-lg font-mono font-bold text-[#0F1E36] block">
                   {item.period}
                 </span>
-                <span className="text-xs font-mono font-semibold text-neutral-400 block mt-1">
+                <span className="text-xs font-mono font-semibold text-slate-400 block mt-1">
                   {item.type}
                 </span>
               </div>
@@ -161,35 +161,35 @@ export default function ThePathSoFar() {
               <div className="md:col-span-9 space-y-4">
                 <div>
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <h3 className="text-xl sm:text-2xl font-bold text-neutral-900 group-hover:text-neutral-700 transition-colors">
+                    <h3 className="text-xl sm:text-2xl font-bold text-[#0F1E36] group-hover:text-slate-700 transition-colors">
                       {item.role}
                     </h3>
-                    <span className="text-xs sm:text-sm font-medium text-neutral-500 flex items-center gap-1">
-                      <MapPin className="w-3.5 h-3.5 text-neutral-400" />
+                    <span className="text-xs sm:text-sm font-medium text-slate-500 flex items-center gap-1">
+                      <MapPin className="w-3.5 h-3.5 text-slate-400" />
                       {item.location}
                     </span>
                   </div>
 
-                  <div className="flex items-center gap-2 text-sm font-semibold text-neutral-800 mt-1">
-                    <Briefcase className="w-4 h-4 text-neutral-500" />
+                  <div className="flex items-center gap-2 text-sm font-semibold text-slate-800 mt-1">
+                    <Briefcase className="w-4 h-4 text-slate-500" />
                     <span>{item.company}</span>
                   </div>
                 </div>
 
-                <p className="text-sm text-neutral-600 leading-relaxed font-normal">
+                <p className="text-sm text-slate-600 leading-relaxed font-normal">
                   {item.description}
                 </p>
 
                 {/* Subtema: Logros & Aportes Clave */}
                 <div>
-                  <h4 className="text-xs font-mono font-semibold text-neutral-500 uppercase tracking-wider mb-2">
+                  <h4 className="text-xs font-mono font-semibold text-slate-500 uppercase tracking-wider mb-2">
                     Logros & Aportes en Terreno
                   </h4>
                   <ul className="space-y-1.5">
                     {item.achievements.map((ach, aIdx) => (
                       <li
                         key={aIdx}
-                        className="text-sm text-neutral-700 leading-relaxed flex items-start gap-2 before:content-['—'] before:text-neutral-400 before:font-bold"
+                        className="text-sm text-slate-700 leading-relaxed flex items-start gap-2 before:content-['—'] before:text-slate-400 before:font-bold"
                       >
                         <span>{ach}</span>
                       </li>
@@ -199,14 +199,14 @@ export default function ThePathSoFar() {
 
                 {/* Subtema: Competencias Aplicadas */}
                 <div>
-                  <h4 className="text-xs font-mono font-semibold text-neutral-500 uppercase tracking-wider mb-2">
+                  <h4 className="text-xs font-mono font-semibold text-slate-500 uppercase tracking-wider mb-2">
                     Competencias Técnicas Aplicadas
                   </h4>
                   <div className="flex flex-wrap gap-1.5">
                     {item.skills.map((skill) => (
                       <span
                         key={skill}
-                        className="px-2.5 py-1 bg-neutral-100 text-neutral-700 text-xs font-mono rounded-md border border-neutral-200/60"
+                        className="px-2.5 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded-md border border-slate-200/60"
                       >
                         {skill}
                       </span>
@@ -220,24 +220,24 @@ export default function ThePathSoFar() {
 
           {/* Tarjeta Final: "Próximo Paso" */}
           <div className="pt-6">
-            <div className="bg-neutral-50 border border-neutral-200 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-sm">
+            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-sm">
               <div className="space-y-1 text-center sm:text-left">
-                <span className="text-xs font-mono uppercase tracking-wider text-neutral-400 font-semibold block">
+                <span className="text-xs font-mono uppercase tracking-wider text-slate-400 font-semibold block">
                   PRÓXIMO PASO
                 </span>
-                <h3 className="text-2xl font-serif font-bold text-neutral-900">
+                <h3 className="text-2xl font-serif font-bold text-[#0F1E36]">
                   ¿Tu equipo de planta o proyectos?
                 </h3>
-                <p className="text-sm text-neutral-600">
+                <p className="text-sm text-slate-600">
                   Disponible para incorporación en roles de Ingeniería de Procesos, Supervisión de Turno, Calidad o HSE en Guayaquil y zona industrial.
                 </p>
               </div>
 
               <a
-                href="https://wa.me/593969763084?text=Hola%20Ing.%20Angelo%20Apolo,%20revisamos%20su%20portafolio%20y%20nos%20gustar%C3%ADa%20conversar."
+                href="https://wa.me/593963245417?text=Hola%20Ing.%20Angelo%20Apolo,%20revisamos%20su%20portafolio%20y%20nos%20gustar%C3%ADa%20conversar."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="shrink-0 inline-flex items-center gap-2 px-6 py-3.5 bg-neutral-900 text-white font-medium text-sm rounded-xl hover:bg-neutral-800 transition-all shadow-sm"
+                className="shrink-0 inline-flex items-center gap-2 px-6 py-3.5 bg-[#0F1E36] text-white font-medium text-sm rounded-xl hover:bg-[#1B365D] transition-all shadow-sm"
               >
                 <span>Conversemos</span>
                 <ArrowUpRight className="w-4 h-4" />

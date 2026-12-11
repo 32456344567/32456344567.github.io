@@ -4,8 +4,8 @@
 
 @layer base {
   :root {
-    --background: #F9F9F8;
-    --foreground: #18181B;
+    --background: #F4F7FA;
+    --foreground: #0F1E36;
   }
   
   html {
@@ -21,17 +21,17 @@
   }
 
   ::selection {
-    background-color: #18181B;
-    color: #F9F9F8;
+    background-color: #0F1E36;
+    color: #F4F7FA;
   }
 }
 
-/* Custom subtle grid background */
+/* Custom subtle technical engineering grid background */
 .bg-grid-editorial {
   background-size: 32px 32px;
   background-image: 
-    linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+    linear-gradient(to right, rgba(15, 30, 54, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 30, 54, 0.04) 1px, transparent 1px);
 }
 
 /* Rotating stamp animation */
@@ -54,14 +54,14 @@
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #F9F9F8;
+  background: #F4F7FA;
 }
 ::-webkit-scrollbar-thumb {
-  background: #D4D4D8;
+  background: #CBD5E1;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #A1A1AA;
+  background: #0284C7;
 }
 
 /* 3D Card perspective */

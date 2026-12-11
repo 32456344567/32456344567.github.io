@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { GraduationCap, Award, BookOpen, MapPin, CheckCircle2, Calendar } from "lucide-react";
 
@@ -107,18 +107,18 @@ const academicSpecializations = [
 
 export default function EducationSection() {
   return (
-    <section id="educacion" className="py-24 border-b border-neutral-200 bg-[#F9F9F8]">
+    <section id="educacion" className="py-24 border-b border-slate-200 bg-[#F4F7FA]">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Encabezado Editorial en Español - Jerarquía Estandarizada */}
         <div className="space-y-3 mb-16">
-          <span className="text-xs font-mono font-semibold tracking-wider text-neutral-400 uppercase block">
+          <span className="text-xs font-mono font-semibold tracking-wider text-slate-400 uppercase block">
             05 — FORMACIÓN ACADÉMICA & ESPECIALIZACIONES
           </span>
-          <h2 className="text-4xl sm:text-5xl font-serif font-bold text-neutral-900 tracking-tight">
+          <h2 className="text-4xl sm:text-5xl font-serif font-bold text-[#0F1E36] tracking-tight">
             Formación académica y posgrado.
           </h2>
-          <p className="text-neutral-600 text-sm sm:text-base max-w-2xl font-normal leading-relaxed">
+          <p className="text-slate-600 text-sm sm:text-base max-w-2xl font-normal leading-relaxed">
             Bases científicas de la ingeniería química combinadas con posgrado internacional en dirección estratégica de operaciones, gestión de proyectos y analítica avanzada.
           </p>
         </div>
@@ -128,60 +128,60 @@ export default function EducationSection() {
           {educationData.map((item, index) => (
             <div
               key={index}
-              className="bg-white rounded-2xl border border-neutral-200 p-6 sm:p-8 shadow-sm hover:shadow-md transition-all space-y-6 group"
+              className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm hover:shadow-md transition-all space-y-6 group"
             >
               
               {/* Encabezado del Título: Grado / Máster */}
-              <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 border-b border-neutral-100 pb-5">
+              <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 border-b border-slate-100 pb-5">
                 <div className="space-y-1.5">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="text-xs font-mono font-semibold text-neutral-500 uppercase tracking-wider">
+                    <span className="text-xs font-mono font-semibold text-slate-500 uppercase tracking-wider">
                       {item.type}
                     </span>
-                    <span className="text-neutral-300">·</span>
+                    <span className="text-slate-300">·</span>
                     <span className={`text-xs font-mono font-semibold px-2.5 py-0.5 rounded-full border ${item.badgeColor}`}>
                       {item.statusBadge}
                     </span>
                   </div>
 
-                  <h3 className="text-xl sm:text-2xl font-bold text-neutral-900 group-hover:text-neutral-700 transition-colors">
+                  <h3 className="text-xl sm:text-2xl font-bold text-[#0F1E36] group-hover:text-slate-700 transition-colors">
                     {item.degree}
                   </h3>
 
-                  <div className="flex flex-wrap items-center gap-y-1 gap-x-4 text-sm text-neutral-600 pt-1">
-                    <span className="font-semibold text-neutral-800 flex items-center gap-1.5">
-                      <GraduationCap className="w-4 h-4 text-neutral-500" />
+                  <div className="flex flex-wrap items-center gap-y-1 gap-x-4 text-sm text-slate-600 pt-1">
+                    <span className="font-semibold text-slate-800 flex items-center gap-1.5">
+                      <GraduationCap className="w-4 h-4 text-slate-500" />
                       {item.institution}
                     </span>
-                    <span className="flex items-center gap-1 text-neutral-500 text-xs sm:text-sm">
-                      <MapPin className="w-3.5 h-3.5 text-neutral-400" />
+                    <span className="flex items-center gap-1 text-slate-500 text-xs sm:text-sm">
+                      <MapPin className="w-3.5 h-3.5 text-slate-400" />
                       {item.location}
                     </span>
                   </div>
                 </div>
 
                 {/* Período */}
-                <div className="shrink-0 flex items-center gap-1.5 px-3 py-1.5 bg-neutral-50 rounded-xl border border-neutral-200/80 text-xs font-mono text-neutral-700">
-                  <Calendar className="w-3.5 h-3.5 text-neutral-500" />
+                <div className="shrink-0 flex items-center gap-1.5 px-3 py-1.5 bg-slate-50 rounded-xl border border-slate-200/80 text-xs font-mono text-slate-700">
+                  <Calendar className="w-3.5 h-3.5 text-slate-500" />
                   <span className="font-semibold">{item.period}</span>
                 </div>
               </div>
 
               {/* Descripción Académica */}
-              <p className="text-sm text-neutral-600 leading-relaxed font-normal">
+              <p className="text-sm text-slate-600 leading-relaxed font-normal">
                 {item.description}
               </p>
 
               {/* Subtema: Hitos & Enfoque Académico */}
               <div>
-                <h4 className="text-xs font-mono font-semibold text-neutral-500 uppercase tracking-wider mb-2">
+                <h4 className="text-xs font-mono font-semibold text-slate-500 uppercase tracking-wider mb-2">
                   Hitos & Enfoque Académico
                 </h4>
                 <ul className="space-y-1.5">
                   {item.highlights.map((h, hIdx) => (
                     <li
                       key={hIdx}
-                      className="text-sm text-neutral-700 leading-relaxed flex items-start gap-2 before:content-['—'] before:text-neutral-400 before:font-bold"
+                      className="text-sm text-slate-700 leading-relaxed flex items-start gap-2 before:content-['—'] before:text-slate-400 before:font-bold"
                     >
                       <span>{h}</span>
                     </li>
@@ -191,14 +191,14 @@ export default function EducationSection() {
 
               {/* Subtema: Competencias Técnicas Adquiridas */}
               <div>
-                <h4 className="text-xs font-mono font-semibold text-neutral-500 uppercase tracking-wider mb-2">
+                <h4 className="text-xs font-mono font-semibold text-slate-500 uppercase tracking-wider mb-2">
                   Competencias Académicas & Técnicas
                 </h4>
                 <div className="flex flex-wrap gap-1.5">
                   {item.competencies.map((comp) => (
                     <span
                       key={comp}
-                      className="px-2.5 py-1 bg-neutral-100 text-neutral-700 text-xs font-mono rounded-md border border-neutral-200/60"
+                      className="px-2.5 py-1 bg-slate-100 text-slate-700 text-xs font-mono rounded-md border border-slate-200/60"
                     >
                       {comp}
                     </span>
@@ -211,15 +211,15 @@ export default function EducationSection() {
         </div>
 
         {/* Sub-Sección: Especializaciones Universitarias & Certificaciones de Rigor */}
-        <div className="mt-14 pt-12 border-t border-neutral-200">
+        <div className="mt-14 pt-12 border-t border-slate-200">
           <div className="space-y-2 mb-8">
-            <span className="text-xs font-mono font-semibold text-neutral-500 uppercase tracking-wider block">
+            <span className="text-xs font-mono font-semibold text-slate-500 uppercase tracking-wider block">
               ACREDITACIONES UNIVERSITARIAS & ACADÉMICAS
             </span>
-            <h3 className="text-2xl font-serif font-bold text-neutral-900">
+            <h3 className="text-2xl font-serif font-bold text-[#0F1E36]">
               Especializaciones complementarias.
             </h3>
-            <p className="text-sm text-neutral-600 leading-relaxed">
+            <p className="text-sm text-slate-600 leading-relaxed">
               Programas de rigor emitidos por universidades e instituciones de estándares internacionales en analítica, mejora de procesos y gestión.
             </p>
           </div>
@@ -228,24 +228,24 @@ export default function EducationSection() {
             {academicSpecializations.map((spec, sIdx) => (
               <div
                 key={sIdx}
-                className="p-5 bg-white rounded-xl border border-neutral-200/90 shadow-sm flex items-start gap-3.5 group hover:border-neutral-300 transition-all"
+                className="p-5 bg-white rounded-xl border border-slate-200/90 shadow-sm flex items-start gap-3.5 group hover:border-slate-300 transition-all"
               >
-                <div className="w-9 h-9 rounded-lg bg-neutral-100 text-neutral-700 flex items-center justify-center shrink-0 mt-0.5 group-hover:bg-neutral-900 group-hover:text-white transition-colors">
+                <div className="w-9 h-9 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 mt-0.5 group-hover:bg-[#0F1E36] group-hover:text-white transition-colors">
                   <Award className="w-4 h-4" />
                 </div>
                 <div className="space-y-1">
                   <div className="flex items-center justify-between gap-2">
-                    <h4 className="font-bold text-sm text-neutral-900">
+                    <h4 className="font-bold text-sm text-[#0F1E36]">
                       {spec.title}
                     </h4>
-                    <span className="text-[11px] font-mono font-medium text-neutral-500 bg-neutral-100 px-2 py-0.5 rounded shrink-0">
+                    <span className="text-[11px] font-mono font-medium text-slate-500 bg-slate-100 px-2 py-0.5 rounded shrink-0">
                       {spec.year}
                     </span>
                   </div>
-                  <p className="text-xs font-mono font-semibold text-neutral-600">
+                  <p className="text-xs font-mono font-semibold text-slate-600">
                     {spec.institution}
                   </p>
-                  <p className="text-xs text-neutral-500 leading-relaxed pt-0.5">
+                  <p className="text-xs text-slate-500 leading-relaxed pt-0.5">
                     {spec.focus}
                   </p>
                 </div>
