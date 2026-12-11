@@ -94,7 +94,7 @@ const projects: Project[] = [
         img: "/assets/img/scada_tab4_sql_duckdb.png",
       },
     ],
-    liveUrl: "https://01optimizacionptarefluentes-production.up.railway.app",
+    liveUrl: "https://apolo-ptar-scada.netlify.app",
     githubUrl: "https://github.com/32456344567/01_Optimizacion_PTAR_Efluentes",
     isCloudLive: true,
     technicalDetails: {
@@ -144,7 +144,7 @@ const projects: Project[] = [
         img: "/assets/img/oee_tab3_business_case.png",
       },
     ],
-    liveUrl: "https://02analisisoeeparadassmed-production.up.railway.app",
+    liveUrl: "https://apolo-oee-smed.netlify.app",
     githubUrl: "https://github.com/32456344567/02_Analisis_OEE_Paradas_SMED",
     isCloudLive: true,
     technicalDetails: {
@@ -194,7 +194,7 @@ const projects: Project[] = [
         img: "/assets/img/copq_tab3_inspeccion_garantia.png",
       },
     ],
-    liveUrl: "https://web-production-cc7d7.up.railway.app",
+    liveUrl: "https://apolo-calidad-copq.netlify.app",
     githubUrl: "https://github.com/32456344567/03_Control_Calidad_Scrap_Retrabajo",
     isCloudLive: true,
     technicalDetails: {
@@ -239,9 +239,9 @@ const projects: Project[] = [
         img: "/assets/img/hse_vision_forklift.png",
       },
     ],
-    liveUrl: "https://github.com/32456344567/10_Vision_EPPs_Zonas_Riesgo_HSE#readme",
+    liveUrl: "https://apolo-hse-vision.netlify.app",
     githubUrl: "https://github.com/32456344567/10_Vision_EPPs_Zonas_Riesgo_HSE",
-    isCloudLive: false,
+    isCloudLive: true,
     technicalDetails: {
       process: "Monitoreo CCTV en zona de prensas, pasillo logístico y tránsito de montacargas (CAM-01, CAM-02, CAM-03)",
       dataset: "891 frames (35.6 s @ 25 FPS) del dataset público Voxel51/Safe_and_Unsafe_Behaviours (CC BY 4.0)",
@@ -497,7 +497,7 @@ export default function ThingsIveBuilt() {
                     <span>{activeProject.isCloudLive ? "ESTADO: OPERACIONAL EN LA NUBE" : "ESTADO: WORKSTATION LOCAL (FASTAPI)"}</span>
                     <span className="text-emerald-400 flex items-center gap-1">
                       <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                      {activeProject.isCloudLive ? "EN VIVO EN RAILWAY" : "CÓDIGO & VIDEO EN GITHUB"}
+                      {activeProject.isCloudLive ? "EN VIVO EN NETLIFY" : "CÓDIGO & VIDEO EN GITHUB"}
                     </span>
                   </div>
 
@@ -665,7 +665,7 @@ export default function ThingsIveBuilt() {
                   </h4>
                   <p className="text-xs text-slate-400">
                     {modalProject.isCloudLive
-                      ? "La aplicación corre en vivo en Railway Cloud con todos sus módulos operativos."
+                      ? "La aplicación corre en vivo en Netlify Cloud con todos sus módulos operativos."
                       : "Incluye motor YOLOv8, calibrador de zonas, telemetría y reportes Excel/Markdown en GitHub."}
                   </p>
                 </div>
