@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { Analytics } from "@/components/Analytics";
 import "./globals.css";
 
 const inter = Inter({
@@ -49,6 +50,7 @@ export default function RootLayout({
   return (
     <html lang="es" className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} scroll-smooth`}>
       <body className="min-h-screen bg-[#F4F7FA] text-[#0F1E36] font-sans selection:bg-[#0F1E36] selection:text-white antialiased bg-grid-editorial">
+        <Analytics />
         {children}
       </body>
     </html>
